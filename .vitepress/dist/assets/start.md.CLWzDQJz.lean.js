@@ -1,0 +1,1 @@
+import{_ as a,c as r,o as t,af as l,ag as i}from"./chunks/framework.DHoBENqX.js";const p=JSON.parse('{"title":"SlimeVR","description":"","frontmatter":{},"headers":[],"relativePath":"start.md","filePath":"start.md"}'),s={name:"start.md"};function o(m,e,n,c,h,_){return t(),r("div",null,[...e[0]||(e[0]=[l("",9)])])}const S=a(s,[["render",o]]);export{p as __pageData,S as default};
